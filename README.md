@@ -277,4 +277,4 @@ Group project, ENSET Douala, supervised by **Prof. GAMOM NGOUNOU EWO Roland Chri
 
 ## License
 
-This projet is under the MIT License; see the [LICECNE](./LICENCE) file
+This projet is under the MIT License; see the [LICENSE](./LICENSE) file
