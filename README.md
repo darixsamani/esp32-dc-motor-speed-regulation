@@ -124,6 +124,7 @@ flowchart LR
 esp32-dc-motor-speed-regulation/
 ├── MotorControl/           # ESP32 firmware (Arduino C++)
 ├── esp32_motor_app/        # Flutter mobile application
+|── docs/                   # Documentation of the project
 ├── rapport group 4 SE.pdf  # Project report
 └── .gitignore
 ```
@@ -138,11 +139,11 @@ $$
 
 | Parameter | Description | Value |
 |---|---|---|
-| $K_p$ | Proportional gain | `TODO` |
-| $K_i$ | Integral gain | `TODO` |
-| $K_d$ | Derivative gain | `TODO` |
+| $K_p$ | Proportional gain | 0.20f |
+| $K_i$ | Integral gain | 0.60f |
+| $K_d$ | Derivative gain | 0.00f |
 | Sampling period | PID loop period | `TODO` ms |
-| PWM frequency / resolution | LEDC configuration | `TODO` kHz / `TODO` bits |
+| PWM frequency / resolution | LEDC configuration | 20000 kHz / 10 bits |
 
 Speed is estimated from the encoder pulse count over each sampling period. The output is saturated to the valid duty-cycle range, and anti-windup is applied to the integral term (`TODO`: confirm this matches your implementation).
 
@@ -250,9 +251,6 @@ The controller was evaluated on the real setup, comparing open-loop and closed-l
 | App home | Live speed chart | PID tuning |
 |---|---|---|
 | ![Home](docs/screenshots/home.png) | ![Chart](docs/screenshots/chart.png) | ![PID](docs/screenshots/pid.png) |
-
-> [!TIP]
-> Create a `docs/screenshots/` folder, add your images and a photo of the hardware setup, then update the paths above.
 
 ## Roadmap
 
