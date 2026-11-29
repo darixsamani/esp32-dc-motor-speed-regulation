@@ -261,7 +261,7 @@ The controller was evaluated on the real setup, comparing open-loop and closed-l
 
 ## Documentation
 
-The full report (architecture, UML diagrams, component choices, results) is available here: [rapport group 4 SE.pdf](./rapport%20group%204%20SE.pdf).
+The full report (architecture, UML diagrams, component choices, results) is available here: [rapport groupe 4 SE.pdf](./rapport%20groupe%204%20SE.pdf).
 
 ## Authors
 
